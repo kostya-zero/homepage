@@ -1,0 +1,11 @@
+node_modules
+.next
+.git
+.env
+.env*
+app/generated
+.codegraph
+.idea
+Dockerfile
+.dockerignore
+*.tsbuildinfo

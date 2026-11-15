@@ -2,6 +2,7 @@ import createMDX from "@next/mdx";
 import { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+    output: "standalone",
     poweredByHeader: false,
     reactCompiler: true,
     experimental: {
